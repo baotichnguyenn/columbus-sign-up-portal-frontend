@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f3e8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Cổng đăng ký tuyển sinh · Columbus School</title>
+<link rel="icon" href="crest.svg">
+
+<link rel="preload" as="font" href="be.woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="gmail" viewBox="0 0 24 24">
+ <g stroke="none">
+  <path fill="#4285f4" d="M1 8h5v13H3a2 2 0 0 1-2-2Z"/>
+  <path fill="#34a853" d="M18 8h5v11a2 2 0 0 1-2 2h-3Z"/>
+  <path fill="#ea4335" d="M6 5.5 12 10l6-4.5v6L12 16l-6-4.5Z"/>
+  <path fill="#c5221f" d="M1 8V6a2.6 2.6 0 0 1 4.2-2L6 4.6v6.9Z"/>
+  <path fill="#fbbc04" d="M18 4.6l.8-.6A2.6 2.6 0 0 1 23 6v2l-5 3.5Z"/>
+ </g>
+</symbol>
+<symbol id="facebook" viewBox="0 0 24 24">
+ <circle fill="#1877f2" stroke="none" cx="12" cy="12" r="11.4"/>
+ <path fill="white" stroke="none" d="M13.9 23.4v-8.7h2.9l.5-3.4h-3.4V9.2c0-1 .4-1.8 1.9-1.8h1.7v-3q-1.2-.2-2.7-.2c-3 0-4.8 1.8-4.8 5v2.1H7v3.4h3v8.7Z"/>
+</symbol>
+<symbol id="vneid" viewBox="0 0 24 24">
+ <rect x="1" y="1" width="22" height="22" rx="6" fill="#c72532" stroke="none"/>
+ <path d="m12 4 1.9 5.5 5.9.1-4.7 3.5 1.7 5.7-4.8-3.4-4.8 3.4 1.7-5.7-4.7-3.5 5.9-.1Z" fill="#ffdf65" stroke="none"/>
+</symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="pencil" viewBox="0 0 24 24"><path d="m4 15 12-12q1.5-1.5 3 0l2 2q1.5 1.5 0 3L9 20l-6 1Zm10-10 5 5M4 15l5 5"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z" fill="currentColor"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14.1A9.3 9.3 0 0 1 9.9 3 9.2 9.2 0 1 0 21 14.1Z"/></symbol>
+<symbol id="day" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol>
+<symbol id="envelope" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.2 5.8a2 2 0 0 0 2.6 0L20.5 6"/></symbol>
+<symbol id="tel" viewBox="0 0 24 24"><path d="M8 3.8c-.5-1.3-3-1.1-4-.5-3 2-1 8 4.1 13.1C13 21.2 19 23 21 20c.6-1 .6-3.5-.6-4l-3.9-1.7c-1.2-.4-2 1.4-3.2 1.1a16 16 0 0 1-5-5c-.3-1.1 1.4-2 1.1-3Z"/></symbol>
+<symbol id="key" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+<symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12 12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+</svg>
+<div class="scene">
+<header>
+<div class="brand"><img src="logo.svg" alt="Columbus School" width="176" height="49"><span id="portal">Cổng đăng ký tuyển sinh</span></div>
+<nav aria-label="Hỗ trợ">
+<button class="guide" id="guide"><svg aria-hidden="true"><use href="#book"/></svg><span>Hướng dẫn đăng ký</span></button>
+<div class="tools">
+<button id="motion" type="button"></button>
+<button id="theme" type="button"></button>
+</div>
+<div class="languages">
+<button id="language" aria-expanded="false" aria-controls="options"><svg aria-hidden="true"><use href="#globe"/></svg><span>VI</span><svg class="chev" aria-hidden="true"><use href="#down"/></svg></button>
+<div id="options" hidden><button lang="vi" data-lang="vi">Tiếng Việt</button><button lang="en" data-lang="en">English</button></div>
+</div>
+</nav>
+</header>
+<main>
+<div class="harbour">
+ <div class="panorama">
+  <svg class="land drawing" viewBox="0 0 1536 1024" preserveAspectRatio="none" aria-hidden="true">
+   <defs>
+    <g id="pine">
+     <path fill="var(--leaf)" d="M-6-123Q-20-97-36-81l17-2-26 35 20-3Q-35-31-52-15q48 3 95-6L17-53l17 1-24-33 14 2q-15-21-30-40Z"/>
+     <path class="pen" d="M-5-84Q-1-29 0 0M-17-71l14 10 13-13M-25-44l23 12 20-17"/>
+    </g>
+    <g id="elm">
+     <path fill="var(--leaf)" d="M-3-122C-30-119-45-63-32-39Q-17-14 12-24C45-37 33-95 11-116Q5-124-3-122Z"/>
+     <path class="pen" d="M-1-88Q2-60 0 0M-18-66l19 15 16-23M1-38l9-10"/>
+    </g>
+    <g id="puff">
+     <path d="M2 45Q-1 21 25 25C32-7 74-9 82 23Q108 10 117 43Q77 48 2 45Z" fill="var(--cloud)" stroke="none"/>
+     <path class="pen" d="M-2 41Q2 18 23 21C31-9 73-13 80 18Q105 6 113 39L80 42m-8 0q-21 3-61 1"/>
+    </g>
+    <g id="twinkle"><path d="M0-17Q3-2 14 0 2 4 0 17-4 4-15 1-2-3 0-17Z" fill="#ffc644"/></g>
+    <g id="pane" stroke-width="3.8">
+     <path d="M0 1l1-23C1-41 24-41 24-23L25 0Z" fill="var(--window)"/>
+     <path class="pen" d="M12-33v33M1-16l23-1M-3 4l32-1"/>
+    </g>
+    <g id="wave" class="pen"><path d="M0 0q16 13 30-1Q44 12 60 0"/></g>
+   </defs>
+   <!-- Flat, overlapping ink washes framing the same map. -->
+   <g stroke="none">
+    <path fill="var(--mist)" d="M-50 164C90 102 117 199 306 104S469 35 633-32H-50ZM1216-45c125 19 115 100 226 100s97 127 161 100V-60ZM1052 1062c109-125 214-28 299-116s106-41 228-152v295Z"/>
+    <path fill="var(--skywash)" d="M-27 115C125 99 127-17 312-41H-27Zm1409-148q68 80 170 89v-96ZM1239 1069c63-61 141-47 181-94s76-46 147-61v166Z"/>
+    <path fill="var(--mist)" d="M-32 455Q53 431 119 488C210 552 213 494 310 537S465 535 553 556L435 710H-32Z"/>
+    <path fill="var(--skywash)" d="M-36 554Q60 492 156 541Q270 514 339 591C424 583 441 485 583 537L519 716H-36Z"/>
+    <path fill="var(--sage)" d="M332 683Q337 578 434 568C476 566 477 484 542 473Q648 358 769 463Q824 491 832 610L723 727Z"/>
+    <path fill="var(--water)" d="M-35 585Q35 551 152 605Q249 601 328 652Q403 659 474 770C515 834 673 849 777 866C994 872 908 1004 1137 1065H-35Z"/>
+    <path fill="var(--sea)" d="M-37 789Q154 774 280 808C390 846 389 874 549 892Q879 907 908 1063H-37Z"/>
+    <path fill="var(--ocean)" d="M-66 920C143 873 125 1048 434 997Q619 966 735 1060H-66Z"/>
+   </g>
+   <g class="pen currents" stroke="var(--foam)">
+    <use href="#wave" x="52" y="784"/><use href="#wave" x="346" y="887"/><use href="#wave" x="623" y="939"/>
+   </g>
+   <!-- Lighthouse island, bridge and footpath. -->
+   <path fill="var(--grass)" d="M30 684C35 620 270 608 292 678C307 730 34 738 30 684Z"/>
+   <use href="#pine" transform="translate(84 670) rotate(-6) scale(.80)"/>
+   <g transform="translate(14 0) scale(.96 1)">
+   <path fill="var(--grass)" d="M410 640C453 536 828 512 870 594C902 650 811 672 820 725C845 859 377 855 362 762Q357 721 410 640Z"/>
+   <path fill="var(--path)" stroke="none" d="M165 660Q193 660 287 671L279 695Q200 667 161 677ZM383 707Q403 670 540 657C689 634 768 642 679 577L725 573C883 656 664 658 573 673Q444 688 429 723Z"/>
+   <path d="M267 675Q331 575 417 682L396 709Q337 636 283 707Z" fill="var(--path)"/>
+   <path class="pen" d="M271 683Q328 590 412 690M302 647l12 20m19-30 1 21m31-15-8 20"/>
+   <path class="pen" stroke-dasharray="9 11" d="M412 696C493 655 843 661 704 592"/>
+   <use href="#elm" transform="translate(551 585) rotate(3) scale(1.05)"/>
+   <use href="#elm" transform="translate(847 599) rotate(7) scale(.88)"/>
+   <!-- The striped beacon. -->
+   <g transform="rotate(-2 174 639)">
+    <path d="M125 665Q137 577 144 493L201 491Q209 582 225 662Z" fill="var(--white)"/>
+    <path d="M142 517L204 514 208 544 138 548ZM134 585L213 581 218 611 131 616Z" fill="var(--coral)"/>
+    <path fill="var(--navy)" d="M157 664v-26q2-22 17-20 16-1 16 20l1 25Zm10-102q7-13 13 0v12h-13Z"/>
+    <path fill="var(--lamp)" d="M144 490l-2-45 60 1-1 45Z"/>
+    <path class="pen" d="M162 450v38m20-39 1 39M173 424l1-14"/>
+    <path fill="var(--navy)" d="M132 448Q172 394 211 447Q186 451 132 448ZM126 487l92-2-4 13-84 1Z"/>
+    <circle cx="174" cy="411" r="7" fill="#ffc34d"/>
+   </g>
+   <path class="rays-ink" d="M108 463l-26-4m32-11-17-13m13 45-16 8m145-41 22-19m-18 38 34-2m-37 17 18 8"/>
+   <!-- Schoolhouse. -->
+   <g transform="rotate(-1 698 582)">
+    <path d="M583 579L581 495 811 494 815 579Q703 586 583 579Z" fill="var(--white)"/>
+    <path d="M565 498L596 454Q660 458 796 450L833 495Q744 499 565 498Z" fill="var(--coral)"/>
+    <path class="pen" d="M698 430l1-49"/>
+    <path d="M702 385Q723 380 749 391L702 404Z" fill="#ffbf41"/>
+    <path d="M649 581L647 475 698 429 754 478 754 581Z" fill="var(--white)"/>
+    <path d="M625 475L698 412 775 473 763 485 698 432 637 486Z" fill="var(--coral)"/>
+    <path fill="var(--navy)" d="M677 581l1-35C678 516 723 515 723 546L722 581Z"/>
+    <path d="M701 536l-1 41" stroke="var(--path)" stroke-width="3"/>
+    <circle cx="700" cy="487" r="24" fill="var(--path)"/>
+    <path class="pen" d="M686 478l14 10 1-17m-4 17 3 2"/>
+    <use href="#pane" x="593" y="551"/><use href="#pane" x="768" y="551"/>
+    <path class="pen" d="M569 584q77 2 97 0m66 1 100-3M665 591l70-1"/>
+   </g>
+   <!-- Two simple markers on the near shore. -->
+   <g transform="translate(90 65) scale(.89) rotate(4 496 757)">
+    <path d="M405 771L424 702 585 704 609 775 517 785Q507 797 495 785L404 779Z" fill="var(--coral)"/>
+    <path d="M505 780Q462 761 409 768L431 695Q487 688 505 710Q533 685 582 695L602 768Q553 762 505 780Z" fill="var(--white)"/>
+    <path class="pen" d="M505 711q-4 36 0 68M444 718q25-3 41 4m-46 15q24-4 44 3m45-18q22-8 39-5m-39 22q25-7 46-3"/>
+   </g>
+   <g transform="translate(704 742) rotate(13) scale(.91)">
+    <circle cy="-59" r="11" fill="var(--path)"/>
+    <path fill="#fbc358" d="M-45-18C-32-70 55-54 47 8S-67 54-45-18Z"/>
+    <circle r="37" fill="var(--white)" stroke-width="3"/>
+    <path class="pen" d="M-30-1h5m49 0h6M0-32v6m0 51v6"/>
+    <path d="M12-28L10 5-13 28-9-4Z" fill="var(--navy)" stroke-width="3"/>
+    <path d="M12-28L10 5-9-4Z" fill="var(--coral)" stroke-width="3"/>
+   </g>
+   </g>
+   <!-- Doodles in the sky. -->
+   <g class="sky-ink">
+    <g class="night-sky" fill="#ffe7a1" stroke="none">
+     <circle cx="95" cy="169" r="2.8"/><circle cx="581" cy="150" r="3.2"/>
+     <circle cx="834" cy="310" r="3.8"/><circle cx="299" cy="452" r="2.8"/>
+     <circle cx="427" cy="392" r="2.8"/><circle cx="1447" cy="345" r="3.5"/>
+     <circle cx="745" cy="368" r="2.7"/><circle cx="867" cy="225" r="2.9"/>
+    </g>
+    <use href="#puff" transform="translate(476 376) rotate(-3)"/>
+    <use href="#puff" transform="translate(318 444) scale(.68)"/>
+    <use href="#puff" transform="translate(777 372) scale(.61)"/>
+    <g class="north-star">
+     <path fill="#ffcb52" d="M668 286Q672 323 711 334Q672 341 669 381Q657 343 628 337Q661 327 668 286Z"/>
+     <path class="pen" d="M632 303l10 11m52 40 11 9m-8-52 11-13m-65 57-10 12"/>
+    </g>
+    <use href="#twinkle" transform="translate(70 361) rotate(-10) scale(.79)"/>
+   </g>
+  </svg>
+  <button id="tower" class="tower" type="button"><span class="beam"></span></button>
+  <button class="boat" type="button" id="boat">
+   <svg class="ship drawing" viewBox="0 0 180 175" aria-hidden="true">
+    <path d="M93 140Q90 73 93 7" fill="none"/>
+    <path d="M91 11Q72 17 50 9L58 20 49 30Q74 36 92 28Z" fill="var(--coral)"/>
+    <path d="M84 37Q26 60 12 117L84 113Z" fill="#fffaf0"/>
+    <path d="M102 46Q143 70 161 112L102 115Z" fill="#ffd05a"/>
+    <path d="M116 67l16 17m-9 0 5 6" class="pen"/>
+    <image href="crest.svg" x="41" y="68" width="35" height="41"/>
+    <path d="M5 126Q84 130 175 120Q159 152 135 162Q82 167 43 162Q19 152 5 126Z" fill="var(--navy)"/>
+    <path d="M14 134Q79 139 165 129" fill="none" stroke="#fff6dc" stroke-width="3"/>
+    <g stroke="#fff6dc" stroke-width="3">
+     <circle class="port" cx="58" cy="149" r="7"/><circle class="port" cx="90" cy="149" r="7"/><circle class="port" cx="122" cy="147" r="7"/>
+    </g>
+    <path d="M13 167q31-8 71 0t82-4" class="pen" stroke="var(--foam)"/>
+   </svg>
+   <svg class="spray" viewBox="0 0 440 100" aria-hidden="true"><path d="M33 77Q13 67 4 71M49 61Q37 33 22 31M62 48L61 36M380 44Q382 30 401 16M396 61Q412 45 433 48" stroke="#FFFBF0" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+  </button>
+ </div>
+ <svg class="sky-art" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+  <g class="gulls" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M284 348q12 1 18 13 8-12 21-10m-13-25q7-3 15 5 5-9 14-9m10 39q9-1 13 6 6-8 14-7"/>
+  </g>
+ </svg>
+ <button type="button" class="sun-control" id="sun-control">
+  <svg class="drawing sky-ink" viewBox="0 0 136 136" aria-hidden="true">
+   <g class="solar">
+    <path class="rays" stroke-width="5.8" d="M67 4l1 18M36 13l8 14M10 36l17 10M4 68l16-1M14 101l13-9m10 31 9-15m24 22-2-17m34 10-9-16m30-10-16-8m23-22-17 1m8-35-15 10m-6-31-9 16"/>
+    <path stroke="none" fill="#ffc64b" d="M34 72C31 23 105 20 106 68S37 122 34 72Z"/>
+    <path stroke-width="5.4" d="M80 34C31 15 6 96 62 103Q107 106 102 62Q100 45 86 39"/>
+   </g>
+   <g class="lunar">
+    <path fill="#ffd467" d="M64 16C29 58 72 102 116 76Q100 128 48 114C1 100 6 25 64 16Z"/>
+    <path fill="#ffdc75" d="M95 19q3 18 17 20-13 3-17 17-3-15-17-17 14-6 17-20Z"/>
+   </g>
+  </svg>
+ </button>
+</div>
+<div class="welcome">
+<h1><span id="first">Hành trình khám phá</span><br><span id="second">của con </span><em><span id="last">bắt đầu từ đây</span><svg class="stroke" viewBox="0 0 306 23" preserveAspectRatio="none" aria-hidden="true"><path d="M2 18Q115 -8 301 9Q309 12 299 13Q140 1 8 22L1 21L12 18Z" fill="#FFC229"/><path d="M14 14Q148 -4 289 10" stroke="#FFC229" stroke-width="2" fill="none"/></svg></em></h1>
+</div>
+<section id="panel" class="panel" aria-labelledby="panel-title"></section>
+</main>
+</div>
+<dialog aria-labelledby="dialog-title"><button class="close" type="button"><svg aria-hidden="true"><use href="#close"/></svg></button><div id="info"></div></dialog>
+</body></html>
